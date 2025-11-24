@@ -1,0 +1,72 @@
+.conversation-list {
+  flex: 1;
+  padding: 20px 0;
+  overflow-y: auto;
+}
+
+.conversation-list h3 {
+  margin: 0 20px 15px 20px;
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #95a5a6;
+}
+
+.conversation-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.conversation-item {
+  padding: 12px 20px;
+  border-left: 3px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.conversation-item:hover {
+  background-color: #34495e;
+  border-left-color: #667eea;
+}
+
+.conversation-item.active {
+  background-color: #34495e;
+  border-left-color: #667eea;
+}
+
+.conv-name {
+  font-weight: 500;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.conv-meta {
+  font-size: 12px;
+  color: #95a5a6;
+}
+
+.no-conversations {
+  padding: 20px;
+  text-align: center;
+  color: #95a5a6;
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .conversation-list {
+    padding: 10px 0;
+  }
+
+  .conversation-item {
+    padding: 10px 15px;
+  }
+
+  .conversation-list h3 {
+    margin: 0 15px 10px 15px;
+  }
+}
